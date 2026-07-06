@@ -1,0 +1,43 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Dhamitee Christian School — Assistant</title>
+  <link rel="stylesheet" href="/static/style.css" />
+</head>
+<body>
+  <div class="page">
+    <header class="header">
+      <div class="brand">
+        <span class="brand-icon">🏫</span>
+        <div>
+          <h1>Dhamitee Christian School</h1>
+          <p class="subtitle">Matero Branch · Assistant</p>
+        </div>
+      </div>
+      <button type="button" class="btn-reset" id="btnReset" title="Clear conversation">New chat</button>
+    </header>
+
+    <main class="chat-wrap">
+      <div class="chat-log" id="chatLog"></div>
+      <form class="chat-form" id="chatForm">
+        <input
+          type="text"
+          id="userInput"
+          placeholder="Ask about fees, uniforms, payments, contact…"
+          autocomplete="off"
+          maxlength="2000"
+        />
+        <button type="submit" id="btnSend">Send</button>
+      </form>
+    </main>
+
+    <footer class="footer">
+      <p>Information may change — confirm with the school. Demo assistant only.</p>
+      <p class="contact-mini">dhamitecs99@gmail.com · 0977 306539 / 0977 176855</p>
+    </footer>
+  </div>
+  <script src="/static/app.js"></script>
+</body>
+</html>
